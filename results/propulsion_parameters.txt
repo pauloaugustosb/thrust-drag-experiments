@@ -1,0 +1,12 @@
+=== PROPULSION PARAMETERS ===
+
+kf = 1.229249e-05 N.s²/rad²
+km = 1.606847e-07 N.m.s²/rad²
+
+=== FIT METRICS ===
+
+R² thrust = 0.998134
+RMSE thrust = 1.057097e-01 N
+
+R² drag = 0.957312
+RMSE drag = 8.532654e-03 N.m
